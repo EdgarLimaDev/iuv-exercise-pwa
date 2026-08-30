@@ -1,5 +1,5 @@
 
-const cacheVersion = 1;
+const cacheVersion = 2;
 
 /**
  * @param {string[]} resources 
