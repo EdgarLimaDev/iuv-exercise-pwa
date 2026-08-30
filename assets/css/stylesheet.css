@@ -12,6 +12,8 @@ body {
 	height: 100vh;
 
 	overflow: hidden;
+	margin: 0;
+	padding: 0;
 }
 
 main {
@@ -35,4 +37,29 @@ p {
 .clock-stick {
 	transform-origin: center;
 	transform: rotate(0deg);
+}
+
+#clock {
+	max-width: 90vw;
+	height: auto;
+}
+
+@media screen and (max-width: 400px) {
+	#date {
+		font-size: 1.9em;
+	}
+
+	#time {
+		font-size: 1.5em;
+	}
+}
+
+@media screen and (max-width: 340px) {
+	#date {
+		font-size: 1.7em;
+	}
+
+	#time {
+		font-size: 1.3em;
+	}
 }
