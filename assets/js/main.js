@@ -61,9 +61,13 @@ function updateDateTime()
 	// El reloj que me quedo padrísimo pero que no importa mucho porque esto es solo una tarea y de todas formas lo
 	// hice a pesar de ser una tarea aunque igual me gustó como quedó
 
-	const hoursDegrees = date.getHours() / 12 * 360;
-	const minutesDegrees = date.getMinutes() / 60 * 360;
-	const secondsDegrees = (date.getSeconds() + date.getMilliseconds() / 1000) / 60 * 360;
+	let secondsDegrees = (date.getSeconds() + date.getMilliseconds() / 1000) / 60;
+	let minutesDegrees = (date.getMinutes() + secondsDegrees) / 60;
+	let hoursDegrees = (date.getHours() + minutesDegrees) / 12;
+
+	secondsDegrees *= 360;
+	minutesDegrees *= 360;
+	hoursDegrees *= 360;
 
 	clockElements.hours.style.transform = `rotate(${hoursDegrees}deg)`;
 	clockElements.minutes.style.transform = `rotate(${minutesDegrees}deg)`;
