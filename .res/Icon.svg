@@ -137,7 +137,7 @@
     </g>
     <g
        id="g32"
-       inkscape:label="hours"
+       inkscape:label="minutes"
        style="display:inline"
        transform="rotate(123.46372,52.916663,52.916665)">
       <path
@@ -155,7 +155,7 @@
     <g
        id="g31"
        style="display:inline"
-       inkscape:label="minutes"
+       inkscape:label="hours"
        transform="rotate(34.297541,52.916663,52.916665)">
       <path
          id="path28"

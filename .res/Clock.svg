@@ -151,7 +151,7 @@
     </g>
     <g
        id="g32"
-       inkscape:label="hours"
+       inkscape:label="minutes"
        style="display:inline">
       <path
          id="path16"
@@ -168,7 +168,7 @@
     <g
        id="g31"
        style="display:inline"
-       inkscape:label="minutes">
+       inkscape:label="hours">
       <path
          id="path28"
          style="display:inline;fill:#374151;fill-opacity:1;stroke-width:10;stroke-linejoin:round;paint-order:stroke fill markers"
