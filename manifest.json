@@ -1,0 +1,20 @@
+{
+	"short_name": "PWA",
+	"name": "Ejercicio IUV - PWA",
+	"icons": [
+		{
+			"src": "icon/low.webp",
+			"sizes": "48x48",
+			"type": "image/webp"
+		},
+		{
+			"src": "icon/high.svg",
+			"sizes": "any"
+		}
+	],
+	"start_url": ".",
+	"display": "standalone",
+	"theme_color": "#f8fafc",
+	"background_color": "#f8fafc",
+	"orientation": "portrait"
+}

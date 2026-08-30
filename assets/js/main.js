@@ -1,0 +1,90 @@
+
+/**
+ * @type {HTMLParagraphElement}
+ */
+const dateParagraph = document.getElementById('date');
+
+/**
+ * @type {HTMLParagraphElement}
+ */
+const timeParagraph = document.getElementById('time');
+
+
+const clockElements = {
+	/**
+	 * @type {SVGGElement}
+	 */
+	hours: document.getElementById('stick-hours'),
+	/**
+	 * @type {SVGGElement}
+	 */
+	minutes: document.getElementById('stick-minutes'),
+	/**
+	 * @type {SVGGElement}
+	 */
+	seconds: document.getElementById('stick-seconds'),
+};
+
+const monthLabels = [
+	'Enero',
+	'Febrero',
+	'Marzo',
+	'Abril',
+	'Mayo',
+	'Junio',
+	'Julio',
+	'Agosto',
+	'Septiembre',
+	'Octubre',
+	'Noviembre',
+	'Diciembre',
+];
+
+
+function updateDateTime()
+{
+	const date = new Date();
+
+	// Texto del tiempo
+	const time = date.toLocaleTimeString();
+
+	const day = date.getDate();
+	const month = date.getMonth();
+	const year = date.getFullYear();
+
+	const dateFormatted = `${day} de ${monthLabels[month]} de ${year}`;
+
+	dateParagraph.textContent = dateFormatted;
+	timeParagraph.textContent = time;
+
+
+	// El reloj que me quedo padrísimo pero que no importa mucho porque esto es solo una tarea y de todas formas lo
+	// hice a pesar de ser una tarea aunque igual me gustó como quedó
+
+	const hoursDegrees = date.getHours() / 12 * 360;
+	const minutesDegrees = date.getMinutes() / 60 * 360;
+	const secondsDegrees = (date.getSeconds() + date.getMilliseconds() / 1000) / 60 * 360;
+
+	clockElements.hours.style.transform = `rotate(${hoursDegrees}deg)`;
+	clockElements.minutes.style.transform = `rotate(${minutesDegrees}deg)`;
+	clockElements.seconds.style.transform = `rotate(${secondsDegrees}deg)`;
+
+	window.requestAnimationFrame(updateDateTime);
+}
+
+window.requestAnimationFrame(updateDateTime);
+updateDateTime();
+
+// Service worker
+(async () =>
+{
+	if (navigator.serviceWorker) {
+		try {
+			const registration = await navigator.serviceWorker.register('service-worker.js', {
+				scope: './',
+			});
+		} catch (e) {
+			console.error(e);
+		}
+	}
+})();
