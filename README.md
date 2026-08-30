@@ -1,8 +1,8 @@
 # Aplicación Web Progresiva de un Reloj Simple
 
-<center>
+<div align="center">
     <img src="icon/high.svg">
-</center>
+</div>
 
 Este repositorio es una actividad para el Instituto Universitario Veracruzano
 como parte de la Maestría en Ingeniería y Desarrollo de Software para la materia
