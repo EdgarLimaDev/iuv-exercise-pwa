@@ -45,7 +45,7 @@ p {
 	height: auto;
 }
 
-@media screen and (max-width: 400px) {
+@media screen and (max-width: 470px) {
 	#date {
 		font-size: 1.9em;
 	}
