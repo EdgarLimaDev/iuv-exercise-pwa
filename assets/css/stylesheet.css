@@ -45,6 +45,24 @@ p {
 	height: auto;
 }
 
+#confetti-container {
+	position: fixed;
+	top: 0;
+	left: 0;
+	bottom: 0;
+	right: 0;
+
+	pointer-events: none;
+}
+
+.confetti-piece {
+	display: block;
+
+	position: absolute;
+	width: 24px;
+	height: 12px;
+}
+
 @media screen and (max-width: 470px) {
 	#date {
 		font-size: 1.9em;

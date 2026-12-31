@@ -1,5 +1,5 @@
 
-const cacheVersion = 3;
+const cacheVersion = 4;
 
 /**
  * @param {string[]} resources 
@@ -44,6 +44,7 @@ self.addEventListener('install', async (event) =>
 		'./assets/css/fonts/bin/Montserrat-Light.woff2',
 		'./assets/css/fonts/montserrat.css',
 		'./assets/css/stylesheet.css',
+		'./assets/js/confetti.js',
 		'./assets/js/main.js',
 		'./favicon.ico',
 		'./icon/high.svg',

@@ -1,3 +1,4 @@
+'use strict';
 
 /**
  * @type {HTMLParagraphElement}
@@ -84,7 +85,7 @@ updateDateTime();
 {
 	if (navigator.serviceWorker) {
 		try {
-			const registration = await navigator.serviceWorker.register('service-worker.js', {
+			await navigator.serviceWorker.register('service-worker.js', {
 				scope: './',
 			});
 		} catch (e) {
